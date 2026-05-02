@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="#{email.confirmation.title}">CodegymJira - email confirmation</title>
+    <meta content="text/html; charset=UTF-8" http-equiv="Content-Type"/>
+</head>
+<body>
+<p th:text="#{email.confirmation.greeting(${user.firstName})}">Hello, user.</p>
+<p th:text="#{email.confirmation.body}">In order to finish the set up of your account and start using CodegymJira, please confirm that you have entered your email correctly.</p>
+<a th:href="${confirmationUrl}" th:text="#{email.confirmation.link}">Confirm email</a>
+</body>
+</html>

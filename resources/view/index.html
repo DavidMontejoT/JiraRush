@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<!--/*@thymesVar id="authUser" type="com.codegym.jira.login.AuthUser"*/-->
+
+<th:block th:replace="~{layout/main::page(title=#{app.title},appMain=~{::appMain})}">
+    <appMain>
+        <h1 th:text="#{app.home}">CodegymJira Home page</h1>
+        <div th:if="${authUser} != null">
+            <form action="/ui/logout" method="post">
+                <button class="btn btn-primary btn-lg mt-3" type="submit" th:text="#{app.logout}">Logout</button>
+            </form>
+        </div>
+    </appMain>
+</th:block>

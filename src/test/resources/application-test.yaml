@@ -1,0 +1,15 @@
+spring:
+  cache.type: none
+  datasource:
+    url: jdbc:h2:mem:jira-test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;NON_KEYWORDS=VALUE
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate.ddl-auto: none
+  liquibase:
+    enabled: false
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/changelog-h2.sql
